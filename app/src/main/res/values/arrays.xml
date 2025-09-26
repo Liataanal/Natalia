@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!-- Jenis kendaraan -->
+<string-array name="vehicle_types">
+    <item>Motor</item>
+    <item>Mobil</item>
+    <item>Truk</item>
+    <item>Bus</item>
+</string-array>
+
+<!-- Status driver -->
+<string-array name="status_types">
+    <item>online</item>
+    <item>offline</item>
+</string-array>
+</resources>

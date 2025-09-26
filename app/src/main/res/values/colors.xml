@@ -1,0 +1,13 @@
+<resources>
+    <!-- Biru elegan ala deepseek -->
+    <color name="primaryBlue">#0A84FF</color>
+    <color name="primaryDark">#003E7E</color>
+    <color name="accentBlue">#4DA3FF</color>
+    <color name="secondaryBlue">#E6F0FF</color> <!-- biru muda soft untuk background input -->
+
+    <!-- Netral -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="grayLight">#F2F2F7</color>
+    <color name="grayDark">#666666</color>
+</resources>
